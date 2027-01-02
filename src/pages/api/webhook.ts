@@ -1,9 +1,10 @@
 import { Webhooks } from "@dodopayments/astro";
+import { DODO_PAYMENTS_WEBHOOK_KEY } from "astro:env/server";
 
 export const prerender = false;
 
 export const POST = Webhooks({
-  webhookKey: import.meta.env.DODO_PAYMENTS_WEBHOOK_KEY,
+  webhookKey: DODO_PAYMENTS_WEBHOOK_KEY,
   // Event handlers
   onSubscriptionActive: async (payload) => {
     console.log("Subscription activated:", payload);
