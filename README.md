@@ -16,7 +16,7 @@ A minimal Astro boilerplate for integrating [Dodo Payments](https://dodopayments
 
 Before you begin, make sure you have:
 
-- **Node.js LTS version** (required for Astro 5)
+- **Node.js 22.12+** (required for Astro 7)
 - **Dodo Payments account** (to access API and Webhook Keys from dashboard)
 
 ## Quick Start
@@ -173,6 +173,8 @@ This boilerplate uses static output with on-demand rendering for API routes. You
 | Cloudflare | [Deploy to Cloudflare](https://docs.astro.build/en/guides/deploy/cloudflare/) |
 
 See [Astro's deployment guides](https://docs.astro.build/en/guides/deploy/) for all platforms.
+
+Set the same `DODO_PAYMENTS_*` variables in your platform's settings. The API routes read them when the server runs; a production build does not use your `.env` file.
 
 ### Update Webhook URL
 
