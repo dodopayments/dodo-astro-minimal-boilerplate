@@ -8,7 +8,7 @@ export default defineConfig({
     // Read at run time, so the keys do not end up in the build output
     schema: {
       DODO_PAYMENTS_API_KEY: envField.string({ context: "server", access: "secret" }),
-      DODO_PAYMENTS_WEBHOOK_KEY: envField.string({ context: "server", access: "secret" }),
+      DODO_PAYMENTS_WEBHOOK_KEY: envField.string({ context: "server", access: "secret", default: "" }),
       DODO_PAYMENTS_RETURN_URL: envField.string({ context: "server", access: "secret", optional: true }),
       DODO_PAYMENTS_ENVIRONMENT: envField.enum({
         context: "server",
